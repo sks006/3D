@@ -471,6 +471,7 @@ int main()
     glDeleteBuffers(1, &portraitEBO);
     glDeleteProgram(shaderProg);
 
+
     glfwTerminate();
     return 0;
 }
